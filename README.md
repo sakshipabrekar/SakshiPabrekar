@@ -1,91 +1,150 @@
-<h1 align="center">Hi 👋, I'm Sakshi Sharad Pabrekar</h1>
+# Hi 👋, I'm Sakshi Sharad Pabrekar
 
-<h3 align="center">
-Full Stack .NET Developer | ASP.NET Core | Web API | SQL Server | Entity Framework Core
-</h3>
+\<h3 align="center">
+Full Stack .NET Developer | ASP.NET Core | Web API | React.js | SQL Server
+\</h3>
 
-<p align="center">
-Passionate about building scalable web applications, RESTful APIs, and modern enterprise solutions using Microsoft technologies.
-</p>
+\<p align="center"> Building secure, scalable, and maintainable web applications using .NET technologies, React.js, and modern software development practices. \</p>
 
-<p align="center">
-📍 Mumbai, India
-</p>
+\<p align="center"> 📍 Mumbai, Maharashtra, India \</p>
 
-<p align="center">
-<a href="mailto:spabrekar24@gmail.com">
-<img src="https://img.shields.io/badge/Email-spabrekar24%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<p align="center"> \<a href="mailto\:pabrekarsakshi08\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b](https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/sakshipabrekar](https://github.com/sakshipabrekar)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://sakshi-portfolio-3urj.vercel.app/](https://sakshi-portfolio-3urj.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a> \</p>
 
-<a href="https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b">
-<img src="https://img.shields.io/badge/LinkedIn-Sakshi%20Pabrekar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+---
 
-<a href="https://github.com/sakshipabrekar">
-<img src="https://img.shields.io/badge/GitHub-sakshipabrekar-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
+## 🚀 Professional Summary
 
+Full Stack .NET Developer with **1.5+ years of experience** in C#, ASP.NET Core, Web API, SQL Server, and React.js.
 
+Skilled in developing secure RESTful APIs using Entity Framework Core, implementing JWT Authentication and Role-Based Access Control (RBAC), and building responsive web interfaces.
 
- 🚀 Professional Summary
+Experienced in enterprise application development, database optimization, API integration, and developing scalable, maintainable applications.
 
-Full Stack .NET Developer with 1.5+ years of experience in designing, developing, and maintaining enterprise web applications using C#, ASP.NET Core, MVC, Web API, Entity Framework Core, LINQ, and SQL Server.
+## 💼 Professional Experience
 
-Experienced in building secure RESTful APIs, implementing JWT Authentication & Authorization, designing responsive user interfaces, and developing scalable applications following Clean Architecture and Object-Oriented Programming (OOP) principles.
+### Software Developer | Netbeans Systems Limited
 
-💎 Tech Stack
+*February 2026 – Present*
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
-![Web API](https://img.shields.io/badge/Web_API-008080?style=for-the-badge)
-![Entity Framework Core](https://img.shields.io/badge/EF_Core-68217A?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+**Client Project: Mazagon Dock Shipbuilders Limited (MDL) Website**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+- Resolved **40+ production issues** using C# and ASP.NET Core, improving website stability and reducing downtime.
+- Developed and maintained RESTful APIs using Entity Framework Core.
+- Optimized SQL Server queries and stored procedures for better performance and reliability.
+- Collaborated with stakeholders to deliver website updates and maintain content accuracy.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+### Web Developer Intern | Mazagon Dock Shipbuilders Limited (MDL)
 
-Currently expanding expertise in:
+*March 2025 – February 2026*
 
-- ☁️ Azure Cloud
-- 🏗️ Microservices Architecture
-- 🐳 Docker
-- ⚙️ DevOps & CI/CD
-- 🚀 Advanced System Design
+- Conducted WCAG accessibility audits and fixed **15+ UI issues** using HTML5, CSS3, and JavaScript.
+- Developed React.js modules for the Contract Management System, including employee pass registration, renewal, and approval workflows.
+- Implemented RBAC across **3 modules: HR, Safety, and Admin**.
+- Contributed to backend development using C#, ASP.NET Core MVC, and SQL Server.
+- Worked in an Agile environment using Git for version control.
+
+## 💎 Technical Skills
+
+### Backend Development
 
 
 
- 🔗 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/sakshipabrekar">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:spabrekar24@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
-<p align="center">
-💬 Open to collaborating on .NET, Web API, Full Stack Development, and Enterprise Application Projects.
-</p>
 
 
 
-> ⭐ "First, solve the problem. Then, write the code."
+
+\
+
+
+### Frontend Development
+
+
+
+
+
+
+\
+
+
+### Database
+
+\
+
+
+### API Development & Security
+
+
+
+\
+
+
+- RESTful API Development
+- JWT Authentication & Authorization
+- Role-Based Access Control (RBAC)
+- Dependency Injection & Middleware
+- Async/Await
+- Secure API Development
+
+### Tools & Development Practices
+
+
+
+
+\
+
+
+- OOP & SOLID Principles
+- Clean Architecture & Design Patterns
+- Microservices (Basics)
+- Data Structures & Algorithms
+- Code Reviews & SDLC
+- IIS, SSMS, pgAdmin
+- API Testing using Postman and Burp Suite
+
+## 🚀 Featured Projects
+
+### 1. AI Blog Hub – AI-Powered Blogging Platform
+
+**Tech Stack:** ASP.NET Core Web API | React.js | SQL Server | OpenAI API
+
+- Developed a full-stack blogging platform with **15+ RESTful API endpoints** for CRUD operations, search, filtering, and user engagement.
+- Implemented JWT authentication and RBAC for Admin, Author, and User roles.
+- Integrated OpenAI API for AI-assisted content generation, SEO suggestions, summarization, and grammar enhancement.
+- Developed an admin dashboard with activity metrics.
+- Optimized EF Core and LINQ queries for faster data retrieval.
+- Documented and tested APIs using Swagger and Postman.
+
+### 2. Srijaan Defence Portal
+
+**Tech Stack:** React.js | ASP.NET Core Web API | PostgreSQL
+
+- Developed a defence procurement portal with **4+ CRUD modules** covering Vendors, Products, Defence Platforms, and Supply Orders.
+- Implemented JWT authentication and RBAC to secure sensitive procurement data.
+- Built sync history dashboards with filtering, status tracking, and remarks.
+- Designed normalized database schemas and optimized database queries.
+- Validated APIs using Postman and Swagger.
+- Used Git and GitHub for version control.
+
+## 🎓 Education
+
+**B.E. in Computer Engineering**
+MCT Rajiv Gandhi Institute of Technology, Mumbai
+CGPA: 7.89/10 | 2025
+
+**Diploma in Computer Engineering**
+Dr. Babasaheb Ambedkar Technological University, Lonere
+CGPA: 8.68/10 | 2022
+
+---
+
+## 🔗 Connect With Me
+
+\<p align="center"> \<a href="[https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b](https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/sakshipabrekar](https://github.com/sakshipabrekar)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://sakshi-portfolio-3urj.vercel.app/](https://sakshi-portfolio-3urj.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a> \<a href="mailto\:pabrekarsakshi08\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \</p>
+
+\<p align="center">
+💬 Open to collaborating on .NET, ASP.NET Core Web API, React.js, AI-powered applications, and enterprise software projects.
+\</p>
+
+\<p align="center">
+⭐ "First, solve the problem. Then, write the code."
+\</p>
