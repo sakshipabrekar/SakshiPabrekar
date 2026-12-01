@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sakshi Sharad Pabrekar
 
-\<h3 align="center">Full Stack .NET Developer | ASP.NET Core | Web API | React.js\</h3>
+\<h3 align="center">Full Stack .NET Developer | ASP.NET Core | Web API | React.js\</h3> 
 
 \<p align="center">
 &#x20; \<a href="[https://sakshi-portfolio-3urj.vercel.app/](https://sakshi-portfolio-3urj.vercel.app/)">
